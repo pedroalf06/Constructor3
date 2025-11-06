@@ -3,7 +3,7 @@
  */
 
 package com.mycompany.construct;
-
+import java.util.Scanner;
 /**
  *
  * @author Usuario
@@ -11,10 +11,18 @@ package com.mycompany.construct;
 public class Construct {
    
      public static void main(String[] args) {
-        Cons c= new Cons("Pedro",15) ;
+        Scanner sc = new Scanner(System.in);
+                   
+        System.out.println("ingrese nombre: ");
+        String nombre = sc.nextLine();
         
-        System.out.println("datos: " + c.getNombre());
-        System.out.println("datos: " + c.getEdad());
+        System.out.println("ingrese edad: ");
+        int edad = sc.nextInt();
+        
+         Cons c= new Cons(nombre,edad) ;
+        
+        System.out.println("datos nombre: " + c.getNombre());
+        System.out.println("datos edad: " + c.getEdad());
         
         
     }

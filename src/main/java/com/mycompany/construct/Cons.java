@@ -10,7 +10,7 @@ package com.mycompany.construct;
  */
 public class Cons {
     
-   private String nombre;
+    private String nombre;
     private int edad;
     
     public Cons(String nombre, int edad){
